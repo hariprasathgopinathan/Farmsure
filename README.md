@@ -1,6 +1,5 @@
 # FarmSure — Assured Contract Farming & Land Access System
 
-**Official Problem Statement ID:** 1640  
 **Problem Statement Title:** Assured Contract Farming System for Stable Market Access  
 **Tagline:** Growing Trust. Securing Markets.  
 
